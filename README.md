@@ -1,9 +1,9 @@
 # Responsi Senior Project - Studi Kasus 1
 
-Nama : [NAMA]  
-NIU : [NIU]  
-Sesi : [SESI]  
-Secret String : [SECRET_STRING]
+Nama : Josiah Hermes  
+NIU : 543958  
+Sesi : Responsi 2  
+Secret String : 6ab3dd95d8032268b9a5bcb26fc0378150b6e02c7cec13b6aa7308f7a78d28bf20261211032329
 
 ## Checklist Responsi
 
